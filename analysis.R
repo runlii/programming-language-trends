@@ -5,7 +5,7 @@ data <- read_csv("stack_overflow_data.csv")
 
 # calculate the percentage of R questions in 2020
 r_2020 <- data %>%
-  filter(year == 2020) %>%          
+  filter(year == 2020, tag == "r") %>%          
   mutate(percentage = round(num_questions / year_total * 100, 2)) 
 
 # identify top 5 language tags by total questions (2015–2020)
